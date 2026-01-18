@@ -1,16 +1,39 @@
-# React + Vite
+# ☕ The Velvet Bean - Digital Coffee House
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> "Brewed Slowly. Served with Love."
 
-Currently, two official plugins are available:
+A highly aesthetic, vintage-style coffee shop website built with **React**, **GSAP**, and **Lenis Scroll**. This project aims to replicate the warm, cozy aroma of a classic café through immersive digital design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live Demo:** [https://day22-vintage-coffee-shop.vercel.app/]
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* **Smooth Inertia Scrolling:** Powered by [Lenis](https://github.com/studio-freight/lenis) for a luxurious feel.
+* **Cinematic Animations:** Text reveals, parallax effects, and image fades using **GSAP ScrollTrigger**.
+* **Vintage Aesthetic:** Custom film grain overlay, serif typography (Cinzel & Pinyon Script), and warm color palette.
+* **Interactive Menu:** **Framer Motion** hover effects that make coffee cards "pop" and glow.
+* **Immersive Video:** Full-width cinematic video section with custom sound controls.
+* **Custom Cursor:** A magnetic, reactive cursor for a premium UI experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+* **Framework:** [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+* **Styling:** SCSS (Sass)
+* **Animations:** [GSAP](https://greensock.com/) (GreenSock)
+* **Smooth Scroll:** @studio-freight/react-lenis
+* **Micro-interactions:** Framer Motion
+* **Icons:** Lucide React
+
+---
+
+## 🚀 Getting Started
+
+If you want to run this project locally, follow these steps:
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/YOUR_USERNAME/vintage-coffee-shop.git](https://github.com/YOUR_USERNAME/vintage-coffee-shop.git)
