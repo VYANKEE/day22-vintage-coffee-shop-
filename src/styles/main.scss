@@ -1,0 +1,64 @@
+/* NOTE: Use @use instead of @import */
+@use 'variables' as *;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background-color: $bg-color;
+  color: $text-color;
+  font-family: $font-body;
+  overflow-x: hidden;
+  cursor: none; /* Hide default cursor */
+}
+
+/* --- VINTAGE NOISE OVERLAY (Film Grain) --- */
+.noise-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+}
+
+/* --- CUSTOM LUXURY CURSOR --- */
+.cursor {
+  width: 12px; height: 12px;
+  background: $gold;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, background-color 0.3s;
+  
+  &.hovered { 
+    width: 60px; height: 60px; 
+    background: white; 
+    opacity: 0.2;
+  }
+}
+
+/* --- UTILITIES --- */
+.container { width: 85%; max-width: 1600px; margin: 0 auto; }
+
+h1, h2, h3 { 
+  font-family: $font-heading; 
+  text-transform: uppercase; 
+  font-weight: 400;
+}
+
+.script-text {
+  font-family: $font-script;
+  color: $gold;
+  font-size: 2rem;
+  text-transform: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+section {
+  padding: 120px 0;
+  position: relative;
+}
