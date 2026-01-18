@@ -4,7 +4,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import photo1 from './assets/photo1.jpg';
 import photo2 from './assets/photo2.jpg';
-import coffeeVideo from './assets/video.mp4';
+
 
 // Import Components
 import Hero from './components/Hero';
