@@ -9,6 +9,8 @@ A highly aesthetic, vintage-style coffee shop website built with **React**, **GS
 
 ---
 
+
+
 ## ✨ Features
 
 * **Smooth Inertia Scrolling:** Powered by [Lenis](https://github.com/studio-freight/lenis) for a luxurious feel.
